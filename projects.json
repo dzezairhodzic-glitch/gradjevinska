@@ -68,5 +68,16 @@
       }
     ],
     "images": []
+  },
+  {
+    "title": "LOREM IPSUM 2",
+    "category": "Affordable",
+    "featured": false,
+    "summary": "",
+    "details": [],
+    "images": [
+      "images/lorem-ipsum-2-1795960653587-0.jpg"
+    ],
+    "slug": "lorem-ipsum-2"
   }
 ]
