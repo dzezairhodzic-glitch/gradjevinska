@@ -4,19 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Admin — Projekti</title>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<title>Admin — SOL LA SI</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#E9E2DD;--ink:#2A2A2A;--red:#DB192F;--mute:#8B8885;--line:#cfc8c3;--display:'Anton','Impact',sans-serif;--body:'Instrument Sans',system-ui,sans-serif}
+:root{--bg:#F2F7F9;--ink:#12384A;--red:#12384A;--mute:#527080;--line:#C9DCE3;--display:'Barlow Semi Condensed','Arial Narrow',Arial,sans-serif;--body:'Barlow',Arial,sans-serif}
 *{box-sizing:border-box;margin:0}
 body{background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--body)}
 .top{display:flex;justify-content:space-between;align-items:center;padding:16px 40px;border-bottom:1px solid var(--ink)}
 .logo{font:400 24px/1 var(--display);color:#fff;background:var(--red);padding:6px 10px;text-decoration:none}
 main{max-width:980px;margin:0 auto;padding:50px 24px 100px}
-h1{font:400 56px/1 var(--display);text-transform:uppercase;margin-bottom:28px}
+h1{font:700 44px/1.05 var(--display);margin-bottom:28px}
 .btn{cursor:pointer;border:1.5px solid var(--ink);background:transparent;border-radius:99px;padding:10px 24px;font:500 15px var(--body);color:var(--ink);transition:.2s}
 .btn:hover{background:var(--ink);color:var(--bg)}
-.btn.red{background:var(--red);border-color:var(--red);color:#fff}.btn.red:hover{background:var(--ink);border-color:var(--ink)}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff}.btn.red:hover{background:#6FA6BC;border-color:#6FA6BC;color:#0B2633}
 .btn:disabled{opacity:.5;cursor:wait}
 .row{display:flex;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
 .row img,.row .th{width:72px;height:54px;object-fit:cover;border-radius:4px;background:#9aa6b2;flex:none}
@@ -32,7 +33,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--red)}
 .im button{position:absolute;top:4px;border:0;background:rgba(0,0,0,.65);color:#fff;border-radius:50%;width:24px;height:24px;cursor:pointer}
 .im .x{right:4px}.im .m{left:4px}
 .im em{position:absolute;bottom:4px;left:4px;background:var(--red);color:#fff;font-size:11px;padding:1px 8px;border-radius:99px;font-style:normal}
-#msg,#lm{margin-left:14px;color:var(--red);font-size:15px}
+#msg,#lm{margin-left:14px;color:#B3261E;font-size:15px}
 .ok{color:var(--red);margin-bottom:14px;font-weight:500}
 .login{max-width:380px;margin:16vh auto;padding:0 24px}
 .hide{display:none!important}
@@ -47,7 +48,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--red)}
   <p style="margin-top:22px"><button class="btn red" id="in">Prijavi se</button><span id="lm"></span></p>
 </div>
 <div id="app" class="hide">
-  <div class="top"><a class="logo" href="/">LOGO</a><button class="btn" id="out">Odjava</button></div>
+  <div class="top"><a href="/" aria-label="Početna"><img src="assets/logo-h-boja.svg" alt="SOL LA SI" height="38" style="display:block"></a><button class="btn" id="out">Odjava</button></div>
   <main id="main"></main>
 </div>
 
