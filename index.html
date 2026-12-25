@@ -1,17 +1,17 @@
 <!DOCTYPE html>
-<html lang="sr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>SOL LA SI — Građevinska firma, Herceg Novi</title>
-<meta name="description" content="SOL LA SI d.o.o. iz Herceg Novog izvodi grube i završne građevinske radove: zidanje, mašinsko i gipsano malterisanje, keramiku, fasade i hidroizolaciju.">
+<title>SOL LA SI — Construction Company, Herceg Novi</title>
+<meta name="description" content="SOL LA SI is a main contractor for structural and finishing construction works: masonry, machine and gypsum plastering, tiling, facades, and waterproofing.">
 <meta name="theme-color" content="#12384A">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* Knjiga grafičkih standarda v1.9: petrolej #12384A, staklo #6FA6BC, svijetli beton #C9DCE3, duboka petrolej #0B2633 */
+/* Graphic standards v1.9: petrol #12384A, glass #6FA6BC, light concrete #C9DCE3, deep petrol #0B2633 */
 :root{--pet:#12384A;--deep:#0B2633;--glass:#6FA6BC;--beton:#C9DCE3;--tint:#F2F7F9;--ink:#12384A;--mute:#527080;--line:#C9DCE3;
 --display:'Barlow Semi Condensed','Arial Narrow',Arial,sans-serif;--body:'Barlow',Arial,sans-serif;
 --gut:clamp(20px,5vw,64px);--pad:max(var(--gut),calc((100vw - 1300px)/2))}
@@ -21,7 +21,7 @@ body{background:#fff;color:var(--ink);font:400 17px/1.55 var(--body);overflow-x:
 img{max-width:100%}
 a{color:inherit;text-decoration:none}
 :focus-visible{outline:2px solid var(--glass);outline-offset:3px}
-/* Navigacija */
+/* Navigation */
 nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:20px var(--pad);padding-top:max(20px,env(safe-area-inset-top));color:#fff;transition:transform .4s,background .3s,padding .3s}
 nav.dark{color:var(--pet)}
 nav.solid{background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);padding-top:12px;padding-bottom:12px;box-shadow:0 1px 0 var(--beton)}
@@ -51,7 +51,7 @@ nav.open .burger i:nth-child(2){top:21px;transform:rotate(-45deg)}
 .hero p{max-width:540px;font-size:clamp(17px,1.6vw,20px)}
 .btn{display:inline-block;width:max-content;max-width:100%;background:var(--glass);color:var(--deep);border:0;border-radius:99px;padding:14px 30px;font:600 15px var(--body);letter-spacing:.08em;text-transform:uppercase;cursor:pointer;transition:background .25s,transform .25s}
 .btn:hover{background:#fff;transform:translateX(4px)}
-/* Sekcije */
+/* Sections */
 section{padding:clamp(72px,11vw,130px) var(--pad)}
 .alt{background:var(--tint)}
 .head{display:flex;align-items:flex-end;gap:clamp(14px,3vw,36px);margin-bottom:clamp(36px,6vw,64px)}
@@ -84,7 +84,7 @@ h3{font:700 clamp(22px,2.4vw,30px)/1.15 var(--display);margin-bottom:12px}
 .card .cap u{margin-left:auto;text-decoration:none;color:var(--pet);transition:transform .3s}
 .card:hover .cap u{transform:translateX(6px)}
 .empty{color:var(--mute)}
-/* Kontakt */
+/* Contact */
 .contact{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(32px,6vw,80px);align-items:start}
 .cform{display:grid;grid-template-columns:1fr 1fr;gap:26px 24px;background:#fff;border:1px solid var(--beton);border-radius:12px;padding:clamp(20px,4vw,44px);box-shadow:0 12px 40px rgba(18,56,74,.06)}
 .f{position:relative}.f.w{grid-column:1/-1}
@@ -99,14 +99,14 @@ h3{font:700 clamp(22px,2.4vw,30px)/1.15 var(--display);margin-bottom:12px}
 .cinfo div{padding:18px 0;border-bottom:1px solid var(--line)}
 .cinfo span{display:block;color:var(--mute);font-size:14px}
 .cinfo b{font:700 clamp(18px,2vw,22px) var(--display);overflow-wrap:anywhere}
-/* Podnožje */
+/* Footer */
 footer{position:relative;background:var(--pet);color:#fff;padding:clamp(40px,6vw,64px) var(--pad) max(28px,env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr auto;gap:28px;align-items:end;overflow:hidden}
 footer::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:repeating-linear-gradient(20deg,rgba(255,255,255,.09) 0 1px,transparent 1px 64px),repeating-linear-gradient(-20deg,rgba(255,255,255,.09) 0 1px,transparent 1px 64px)}
 footer>*{position:relative}
 footer img{height:48px;width:auto;display:block;margin-bottom:18px}
 footer .sl{font:600 clamp(20px,2.4vw,28px) var(--display)}
 footer small{display:block;font-size:14px;color:var(--beton);text-align:right}
-/* Panel projekta */
+/* Project drawer */
 #drawer{position:fixed;inset:0;z-index:50;visibility:hidden}
 #drawer.open{visibility:visible}
 #drawer .back{position:absolute;inset:0;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);background:rgba(11,38,51,.35);opacity:0;transition:.4s}
@@ -124,14 +124,14 @@ footer small{display:block;font-size:14px;color:var(--beton);text-align:right}
 .gal{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,24px);margin-top:clamp(36px,5vw,60px)}
 .gal .ph{aspect-ratio:4/3}
 .gal .ph:first-child{grid-column:1/-1;aspect-ratio:16/9}
-/* Animacije */
+/* Animations */
 .w{display:inline-block;white-space:nowrap}
 .ch{display:inline-block;opacity:0;transform:translateY(.45em) scale(.7);filter:blur(6px);transition:opacity .5s,transform .7s cubic-bezier(.2,.9,.2,1),filter .6s}
 .in .ch{opacity:1;transform:none;filter:none}
 .rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .9s cubic-bezier(.2,.8,.2,1),background .25s,color .25s}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ch,.rv{opacity:1;transform:none;filter:none;transition:none}}
-/* Responzivnost */
+/* Responsive */
 @media(max-width:1024px){.proj{grid-template-columns:190px 1fr}.hero::after{height:min(70%,700px)}}
 @media(max-width:860px){
  .burger{display:block}
@@ -161,35 +161,35 @@ footer small{display:block;font-size:14px;color:var(--beton);text-align:right}
 </head>
 <body>
 <nav id="nav">
-  <a class="brand" href="#top" aria-label="SOL LA SI — početna"><img class="lg-n" src="assets/logo-h-negativ.svg" alt="SOL LA SI Građevinska firma"><img class="lg-b" src="assets/logo-h-boja.svg" alt="" aria-hidden="true"></a>
-  <button class="burger" id="bg" aria-label="Meni" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
-  <ul id="menu"><li><a href="#company">O nama</a></li><li><a href="#approach">Naš pristup</a></li><li><a href="#projects">Projekti</a></li><li><a href="#contact">Kontakt</a></li></ul>
+  <a class="brand" href="#top" aria-label="SOL LA SI — home"><img class="lg-n" src="assets/logo-h-negativ.svg" alt="SOL LA SI Construction Company"><img class="lg-b" src="assets/logo-h-boja.svg" alt="" aria-hidden="true"></a>
+  <button class="burger" id="bg" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <ul id="menu"><li><a href="#company">About us</a></li><li><a href="#approach">Our approach</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul>
 </nav>
 
 <header class="hero" id="top">
-  <span class="eb">Građevinska firma · Herceg Novi</span>
-  <h1 data-split>Glavni izvođač grubih i završnih radova.</h1>
-  <p>Inženjerski pristup, tehnički ispravna rješenja i rokovi koji se poštuju.</p>
-  <a class="btn" href="#contact">Pošaljite upit</a>
+  <span class="eb">Construction Company · Herceg Novi</span>
+  <h1 data-split>Main contractor for structural and finishing works.</h1>
+  <p>Engineering discipline, technically sound execution, and schedules delivered on time.</p>
+  <a class="btn" href="#contact">Request a quote</a>
 </header>
 
 <section id="company">
-  <div class="head"><span class="num" data-split>01</span><h2 data-split>O nama</h2></div>
-  <div class="co"><span class="ph"></span><div><h3>Grubi i završni radovi na jednom mjestu</h3><p>Specijalizovani smo za izvođenje konstruktivnih (grubih) i završnih građevinskih radova na stambenim i poslovnim objektima širom Boke Kotorske i crnogorskog primorja. Radimo precizno, organizovano i uz strogo poštovanje projektne dokumentacije i dogovorenih rokova.</p></div></div>
-  <div class="co"><span class="ph"></span><div><h3>Završni radovi i enterijer</h3><p>Izvodimo mašinsko i gipsano malterisanje, molerske radove, sisteme spuštenih plafona i pregradnih zidova od gips-kartonskih ploča, kao i keramičarske radove. Svaku površinu pripremamo i obrađujemo po najvišim standardima kvaliteta.</p></div></div>
-  <div class="co"><span class="ph"></span><div><h3>Fasade, kamen i hidroizolacija</h3><p>Pružamo kompletna rješenja za spoljašnju termoizolaciju, kamenarske radove na fasadama, te profesionalnu hidroizolaciju i termoizolaciju objekata — od temelja i potpornih zidova do terasa i bazena, pružajući dugotrajnu zaštitu u primorskoj klimi.</p></div></div>
+  <div class="head"><span class="num" data-split>01</span><h2 data-split>About us</h2></div>
+  <div class="co"><span class="ph"></span><div><h3>Structural and finishing works under one roof</h3><p>Our company specializes in both structural and finishing construction works across residential, commercial, and coastal developments. Every phase is coordinated against structural drawings and site tolerances so the build holds up long after handover.</p></div></div>
+  <div class="co"><span class="ph"></span><div><h3>Interior finishes and partitions</h3><p>We execute machine-applied plastering, gypsum plastering and painting, plasterboard ceiling and partition wall systems, and precision ceramic tiling. Surfaces are leveled and finished for clean handovers and low lifecycle maintenance.</p></div></div>
+  <div class="co"><span class="ph"></span><div><h3>Facades, stone, and waterproofing</h3><p>Our scope covers external thermal insulation, stone works on facades, and dedicated waterproofing and insulation systems — protecting foundations, retaining walls, terraces, and pools against demanding marine exposure.</p></div></div>
 </section>
 
 <section id="approach" class="alt">
-  <div class="head"><span class="num" data-split>02</span><h2 data-split>Naš pristup</h2></div>
+  <div class="head"><span class="num" data-split>02</span><h2 data-split>Our approach</h2></div>
   <div class="appr">
-    <div><h3>Kakvi smo</h3><p data-n="01">Pouzdani</p><p data-n="02">Analitični</p><p data-n="03">Disciplinovani</p><p data-n="04">Etični</p><p data-n="05">Usmjereni na rješenja</p></div>
-    <div><h3>Kako radimo</h3><p data-n="01">Inženjerski pristup</p><p data-n="02">Tačnost u svakoj fazi</p><p data-n="03">Odgovornost prema investitoru</p><p data-n="04">Od temelja do fasade</p></div>
+    <div><h3>Who we are</h3><p data-n="01">Reliable</p><p data-n="02">Analytical</p><p data-n="03">Disciplined</p><p data-n="04">Ethical</p><p data-n="05">Solution-driven</p></div>
+    <div><h3>How we work</h3><p data-n="01">Engineering-led execution</p><p data-n="02">Accuracy at every stage</p><p data-n="03">Accountability to the client</p><p data-n="04">From foundations to facade</p></div>
   </div>
 </section>
 
 <section id="projects">
-  <div class="head"><span class="num" data-split>03</span><h2 data-split>Projekti</h2></div>
+  <div class="head"><span class="num" data-split>03</span><h2 data-split>Projects</h2></div>
   <div class="proj">
     <div class="filters" id="filters"></div>
     <div class="grid" id="grid"></div>
@@ -197,41 +197,41 @@ footer small{display:block;font-size:14px;color:var(--beton);text-align:right}
 </section>
 
 <section id="contact" class="alt">
-  <div class="head"><span class="num" data-split>04</span><h2 data-split>Kontakt</h2></div>
+  <div class="head"><span class="num" data-split>04</span><h2 data-split>Contact</h2></div>
   <div class="contact">
     <form class="cform" id="cf" action="https://api.web3forms.com/submit" method="POST">
       <input type="hidden" name="access_key" value="ZAMIJENI_SA_WEB3FORMS_KLJUCEM">
-      <div class="f"><input name="ime" placeholder=" " required autocomplete="given-name"><label>Ime*</label></div>
-      <div class="f"><input name="prezime" placeholder=" " required autocomplete="family-name"><label>Prezime*</label></div>
-      <div class="f"><input name="telefon" type="tel" placeholder=" " autocomplete="tel"><label>Telefon</label></div>
+      <div class="f"><input name="first_name" placeholder=" " required autocomplete="given-name"><label>First name*</label></div>
+      <div class="f"><input name="last_name" placeholder=" " required autocomplete="family-name"><label>Last name*</label></div>
+      <div class="f"><input name="phone" type="tel" placeholder=" " autocomplete="tel"><label>Phone</label></div>
       <div class="f"><input type="email" name="email" placeholder=" " required autocomplete="email"><label>Email*</label></div>
-      <div class="f w"><textarea name="poruka" rows="4" placeholder=" " required></textarea><label>Poruka*</label></div>
-      <div class="send"><button class="btn">Pošalji poruku</button><span id="fs" role="status"></span></div>
+      <div class="f w"><textarea name="message" rows="4" placeholder=" " required></textarea><label>Message*</label></div>
+      <div class="send"><button class="btn">Send message</button><span id="fs" role="status"></span></div>
     </form>
     <div class="cinfo">
-      <div><span>Adresa</span><b>Torta 15, 85345 Đenovići, Herceg Novi</b></div>
-      <div><span>Telefon</span><b><a href="tel:+38269254979">+382 69 254 979</a></b></div>
+      <div><span>Address</span><b>Torta 15, 85345 Đenovići, Herceg Novi</b></div>
+      <div><span>Phone</span><b><a href="tel:+38269254979">+382 69 254 979</a></b></div>
       <div><span>Email</span><b><a href="mailto:info@sollasi.me">info@sollasi.me</a></b></div>
-      <div><span>Radno vrijeme</span><b>Pon – Pet, 08:00 – 16:00</b></div>
+      <div><span>Working hours</span><b>Mon – Fri, 08:00 – 16:00</b></div>
     </div>
   </div>
 </section>
 
 <footer>
-  <div><img src="assets/logo-h-negativ.svg" alt="SOL LA SI Građevinska firma"><p class="sl">Zgrada pamti kako je građena.</p></div>
-  <small>© SOL LA SI d.o.o. · Herceg Novi, Crna Gora<br>www.sollasi.me</small>
+  <div><img src="assets/logo-h-negativ.svg" alt="SOL LA SI Construction Company"><p class="sl">A building remembers how it was built.</p></div>
+  <small>© SOL LA SI d.o.o. · Herceg Novi, Montenegro<br>www.sollasi.me</small>
 </footer>
 
 <div id="drawer" aria-hidden="true">
   <div class="back" id="back"></div>
   <div class="panel" id="panel"></div>
-  <button id="x" aria-label="Zatvori">×</button>
+  <button id="x" aria-label="Close">×</button>
 </div>
 
 <script>
 const $=s=>document.querySelector(s);
-const CATS=['Istaknuto','Grubi radovi','Završni radovi','Eksterijer i bazeni','Svi projekti'];
-let data=[],cat='Istaknuto';
+const CATS=['Featured','Structural','Finishing','Exterior & Pools','All Projects'];
+let data=[],cat='Featured';
 const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const img=(p,i)=>p.images&&p.images[i]?`<img class="ph" src="${esc(p.images[i])}" alt="${esc(p.title)}" loading="lazy">`:`<span class="ph"></span>`;
 
@@ -239,10 +239,10 @@ function renderFilters(){
   $('#filters').innerHTML=CATS.map(c=>`<button class="${c===cat?'on':''}" data-c="${esc(c)}">${c}</button>`).join('');
 }
 function renderGrid(){
-  const list=data.filter(p=>cat==='Svi projekti'||(cat==='Istaknuto'?p.featured:p.category===cat));
-  if(!list.length){$('#grid').innerHTML='<p class="empty">Nema projekata u ovoj kategoriji.</p>';return}
+  const list=data.filter(p=>cat==='All Projects'||(cat==='Featured'?p.featured:p.category===cat));
+  if(!list.length){$('#grid').innerHTML='<p class="empty">No projects in this category.</p>';return}
   const cols=[[],[]];list.forEach((p,i)=>cols[i%2].push(p));
-  $('#grid').innerHTML=cols.map(c=>`<div class="col">${c.map(p=>`<a class="card rv" href="?projekat=${esc(p.slug)}" data-s="${esc(p.slug)}">${img(p,0)}<div class="cap"><b>${esc(p.title)}</b><i>${esc(p.category)}</i><u>→</u></div></a>`).join('')}</div>`).join('');
+  $('#grid').innerHTML=cols.map(c=>`<div class="col">${c.map(p=>`<a class="card rv" href="?project=${esc(p.slug)}" data-s="${esc(p.slug)}">${img(p,0)}<div class="cap"><b>${esc(p.title)}</b><i>${esc(p.category)}</i><u>→</u></div></a>`).join('')}</div>`).join('');
   observe($('#grid'));
 }
 function openProject(slug,push){
@@ -251,11 +251,11 @@ function openProject(slug,push){
   $('#panel').scrollTop=0;const hh=$('#panel h1');split(hh);setTimeout(()=>play(hh),380);
   $('#drawer').classList.add('open');$('#drawer').setAttribute('aria-hidden','false');document.body.style.overflow='hidden';
   document.title=p.title+' — SOL LA SI';
-  if(push)history.pushState({},'','?projekat='+slug);
+  if(push)history.pushState({},'','?project='+slug);
 }
 function closeProject(push){
   $('#drawer').classList.remove('open');$('#drawer').setAttribute('aria-hidden','true');document.body.style.overflow='';
-  document.title='SOL LA SI — Građevinska firma, Herceg Novi';
+  document.title='SOL LA SI — Construction Company, Herceg Novi';
   if(push)history.pushState({},'',location.pathname+'#projects');
 }
 document.addEventListener('click',e=>{
@@ -264,9 +264,9 @@ document.addEventListener('click',e=>{
 });
 $('#x').onclick=$('#back').onclick=()=>closeProject(true);
 addEventListener('keydown',e=>{if(e.key==='Escape'){closeProject(true);closeMenu()}});
-addEventListener('popstate',()=>{const s=new URLSearchParams(location.search).get('projekat');s?openProject(s,false):closeProject(false)});
+addEventListener('popstate',()=>{const s=new URLSearchParams(location.search).get('project');s?openProject(s,false):closeProject(false)});
 
-/* Animacije: slova se pojavljuju nasumičnim redoslijedom, brojevi se "vrte" prije nego se zaustave */
+/* Animations: letters stagger in randomly, numbers spin before settling */
 const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 function split(el){
   el.setAttribute('aria-label',el.textContent.replace(/\s+/g,' ').trim());
@@ -304,7 +304,7 @@ function observe(root=document){
 document.querySelectorAll('.eb,.hero p,.hero .btn,.co,.appr h3,.appr p,.cform,.cinfo div').forEach(e=>e.classList.add('rv'));
 observe();
 
-/* Navigacija: providna preko hero-a, bijela poslije; sakriva se pri skrolu dolje; mobilni meni */
+/* Navigation: transparent over hero, solid after; hides on scroll down; mobile menu */
 const nav=$('#nav'),hero=$('.hero'),bg=$('#bg');let ly=0;
 function closeMenu(){nav.classList.remove('open');bg.setAttribute('aria-expanded','false');if(!$('#drawer').classList.contains('open'))document.body.style.overflow=''}
 bg.onclick=()=>{const o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''};
@@ -317,20 +317,20 @@ addEventListener('scroll',()=>{
   ly=y;
 },{passive:true});
 
-/* Kontakt forma: slanje bez napuštanja stranice */
+/* Contact form: submit without leaving the page */
 $('#cf').addEventListener('submit',async e=>{
   e.preventDefault();const f=e.target,b=f.querySelector('button'),s=$('#fs');
-  b.disabled=true;s.textContent='Šaljem…';
+  b.disabled=true;s.textContent='Sending…';
   try{const r=await fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});
-    if(!(await r.json()).success)throw 0;s.textContent='Hvala! Poruka je poslata.';f.reset()}
-  catch{s.textContent='Greška pri slanju, pokušajte ponovo.'}
+    if(!(await r.json()).success)throw 0;s.textContent='Thank you. Your message has been sent.';f.reset()}
+  catch{s.textContent='Failed to send. Please try again.'}
   b.disabled=false;
 });
 
 fetch('projects.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   data=d;renderFilters();renderGrid();
-  const s=new URLSearchParams(location.search).get('projekat');if(s)openProject(s,false);
-}).catch(()=>{$('#grid').innerHTML='<p class="empty">Projekti se trenutno ne mogu učitati.</p>'});
+  const s=new URLSearchParams(location.search).get('project');if(s)openProject(s,false);
+}).catch(()=>{$('#grid').innerHTML='<p class="empty">Unable to load projects right now.</p>'});
 </script>
 </body>
 </html>
