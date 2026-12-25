@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SOL LA SI — Građevinska firma, Herceg Novi</title>
-<meta name="description" content="SOL LA SI je glavni izvođač grubih i završnih građevinskih radova. Zgrada pamti kako je građena.">
+<meta name="description" content="SOL LA SI d.o.o. iz Herceg Novog izvodi grube i završne građevinske radove: zidanje, mašinsko i gipsano malterisanje, keramiku, fasade i hidroizolaciju.">
 <meta name="theme-color" content="#12384A">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -175,9 +175,9 @@ footer small{display:block;font-size:14px;color:var(--beton);text-align:right}
 
 <section id="company">
   <div class="head"><span class="num" data-split>01</span><h2 data-split>O nama</h2></div>
-  <div class="co"><span class="ph"></span><div><h3>Lorem ipsum dolor sit amet consectetur</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p></div></div>
-  <div class="co"><span class="ph"></span><div><h3>Ut enim ad minim veniam quis nostrud</h3><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p></div></div>
-  <div class="co"><span class="ph"></span><div><h3>Duis aute irure dolor in reprehenderit</h3><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p></div></div>
+  <div class="co"><span class="ph"></span><div><h3>Grubi i završni radovi na jednom mjestu</h3><p>Specijalizovani smo za izvođenje konstruktivnih (grubih) i završnih građevinskih radova na stambenim i poslovnim objektima širom Boke Kotorske i crnogorskog primorja. Radimo precizno, organizovano i uz strogo poštovanje projektne dokumentacije i dogovorenih rokova.</p></div></div>
+  <div class="co"><span class="ph"></span><div><h3>Završni radovi i enterijer</h3><p>Izvodimo mašinsko i gipsano malterisanje, molerske radove, sisteme spuštenih plafona i pregradnih zidova od gips-kartonskih ploča, kao i keramičarske radove. Svaku površinu pripremamo i obrađujemo po najvišim standardima kvaliteta.</p></div></div>
+  <div class="co"><span class="ph"></span><div><h3>Fasade, kamen i hidroizolacija</h3><p>Pružamo kompletna rješenja za spoljašnju termoizolaciju, kamenarske radove na fasadama, te profesionalnu hidroizolaciju i termoizolaciju objekata — od temelja i potpornih zidova do terasa i bazena, pružajući dugotrajnu zaštitu u primorskoj klimi.</p></div></div>
 </section>
 
 <section id="approach" class="alt">
@@ -230,8 +230,8 @@ footer small{display:block;font-size:14px;color:var(--beton);text-align:right}
 
 <script>
 const $=s=>document.querySelector(s);
-const CATS=['Featured','Affordable','Market Rate / Luxury','Renovation / Retrofits','All Projects'];
-let data=[],cat='Featured';
+const CATS=['Istaknuto','Grubi radovi','Završni radovi','Eksterijer i bazeni','Svi projekti'];
+let data=[],cat='Istaknuto';
 const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const img=(p,i)=>p.images&&p.images[i]?`<img class="ph" src="${esc(p.images[i])}" alt="${esc(p.title)}" loading="lazy">`:`<span class="ph"></span>`;
 
@@ -239,7 +239,7 @@ function renderFilters(){
   $('#filters').innerHTML=CATS.map(c=>`<button class="${c===cat?'on':''}" data-c="${esc(c)}">${c}</button>`).join('');
 }
 function renderGrid(){
-  const list=data.filter(p=>cat==='All Projects'||(cat==='Featured'?p.featured:p.category===cat));
+  const list=data.filter(p=>cat==='Svi projekti'||(cat==='Istaknuto'?p.featured:p.category===cat));
   if(!list.length){$('#grid').innerHTML='<p class="empty">Nema projekata u ovoj kategoriji.</p>';return}
   const cols=[[],[]];list.forEach((p,i)=>cols[i%2].push(p));
   $('#grid').innerHTML=cols.map(c=>`<div class="col">${c.map(p=>`<a class="card rv" href="?projekat=${esc(p.slug)}" data-s="${esc(p.slug)}">${img(p,0)}<div class="cap"><b>${esc(p.title)}</b><i>${esc(p.category)}</i><u>→</u></div></a>`).join('')}</div>`).join('');
