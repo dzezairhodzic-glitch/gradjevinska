@@ -79,5 +79,31 @@
       "images/lorem-ipsum-2-1795960653587-0.jpg"
     ],
     "slug": "lorem-ipsum-2"
+  },
+  {
+    "title": "TOPLA, HERCEG NOVI - Fasada",
+    "category": "Renovation / Retrofits",
+    "featured": true,
+    "summary": "Very interesting. Nice, nice, nice, niceeee!",
+    "details": [
+      {
+        "label": "Lokacija",
+        "value": "Topla, Herceg Novi"
+      },
+      {
+        "label": "Investitor",
+        "value": "Mantis Company"
+      }
+    ],
+    "images": [
+      "images/topla-herceg-novi-fasada-1798213037455-0.jpg",
+      "images/topla-herceg-novi-fasada-1798213037455-1.jpg",
+      "images/topla-herceg-novi-fasada-1798213037455-2.jpg",
+      "images/topla-herceg-novi-fasada-1798213037455-3.jpg",
+      "images/topla-herceg-novi-fasada-1798213037455-4.jpg",
+      "images/topla-herceg-novi-fasada-1798213037455-5.jpg",
+      "images/topla-herceg-novi-fasada-1798213037455-6.jpg"
+    ],
+    "slug": "topla-herceg-novi-fasada"
   }
 ]
